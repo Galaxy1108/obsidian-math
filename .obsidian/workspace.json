@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "第一章-集合与逻辑.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -170,6 +170,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:创建新数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -181,6 +182,7 @@
   },
   "active": "2b649c3c4e537d0d",
   "lastOpenFiles": [
+    "第一章-集合与逻辑.pdf",
     "第一章-集合与逻辑.md"
   ]
 }
